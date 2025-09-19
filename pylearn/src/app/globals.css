@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--fg));
+  background:
+    radial-gradient(60rem 60rem at 10% 10%, rgba(109,40,217,0.08), transparent 60%),
+    radial-gradient(40rem 40rem at 90% 20%, rgba(16,185,129,0.08), transparent 60%),
+    radial-gradient(50rem 50rem at 50% 80%, rgba(59,130,246,0.08), transparent 60%),
+    rgb(var(--bg));
+}
